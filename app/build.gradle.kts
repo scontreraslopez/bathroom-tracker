@@ -54,5 +54,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     implementation(libs.datafaker)
+    implementation(libs.kotlinx.datetime)
+
 
 }
